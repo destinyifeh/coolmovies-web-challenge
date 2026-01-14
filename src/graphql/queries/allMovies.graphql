@@ -1,0 +1,8 @@
+query AllMovies {
+  allMovies {
+    nodes {
+      id
+      title
+    }
+  }
+}

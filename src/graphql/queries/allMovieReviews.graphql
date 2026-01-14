@@ -1,0 +1,38 @@
+query AllMovieReviews {
+  allMovieReviews {
+    nodes {
+      nodeId
+      id
+      title
+      body
+      rating
+      movieId
+      userReviewerId
+      movieByMovieId {
+        id
+        title
+      }
+      userByUserReviewerId {
+        id
+        name
+      }
+      commentsByMovieReviewId {
+        totalCount
+        pageInfo {
+          hasNextPage
+          hasPreviousPage
+        }
+        nodes {
+          nodeId
+          id
+          title
+          body
+          userByUserId {
+            id
+            name
+          }
+        }
+      }
+    }
+  }
+}
